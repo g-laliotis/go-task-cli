@@ -46,7 +46,7 @@ Add, track, complete, and filter tasks with priorities and due dates — all fro
 
 ### Clone the repository
 ```bash
-git clone https://github.com/g-laliotis/Go-CLI-Task-Manager.git
+git clone https://github.com/g-laliotis/go-task-cli.git
 cd go-task-cli
 ```
 ### Build the binary
